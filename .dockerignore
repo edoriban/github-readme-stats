@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+.husky
+.vscode
+.devcontainer
+tests
+coverage
+*.md
+!readme.md
